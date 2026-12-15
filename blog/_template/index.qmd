@@ -3,9 +3,17 @@
 title: "Post title"
 description: "One line that shows up on the card"
 date: "2026-12-15"
-categories: [research]
-# image: cover.jpg      # optional card image, saved in this folder
-# lang: ko              # add this line for a Korean post
+categories: [PhD life]   # any words; each becomes a filter on the Blog page
+# image: cover.jpg       # optional card image, saved in this folder
+# lang: ko               # add this line for a Korean post
 ---
 
 Text here.
+
+## R code example (delete if not needed)
+
+```{r}
+#| label: example
+fit <- lm(mpg ~ wt, data = mtcars)
+summary(fit)
+```
