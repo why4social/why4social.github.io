@@ -1,0 +1,15 @@
+---
+title: "Methods"
+subtitle: "Notes on statistical methods, with R code"
+listing:
+  contents:
+    - "*/index.qmd"
+  sort: "date desc"
+  type: grid
+  grid-columns: 3
+  categories: true
+  fields: [image, date, title, description, categories]
+  image-placeholder: ../placeholder.svg
+  feed: true
+page-layout: full
+---

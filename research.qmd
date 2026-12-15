@@ -1,0 +1,22 @@
+---
+title: "Research"
+---
+
+He asks how the way a society shares the responsibility of care shapes caregivers' resources, such as time, sleep, income, and social connection, and how those resources in turn shape their health. His current study uses national time-use data to examine how caregiving relates to sleep deprivation among U.S. adults.
+
+<ul class="tags">
+<li>Family caregiving</li>
+<li>Chronic illness and disability</li>
+<li>Social determinants of health</li>
+<li>Social welfare policy</li>
+</ul>
+
+<!--
+Sections to fill in when ready (remove the comment markers to show them):
+
+## Publications
+
+## Presentations
+
+## Working papers
+-->
