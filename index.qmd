@@ -1,5 +1,5 @@
 ---
-pagetitle: "Young Do Park | WHY4SOCIAL"
+pagetitle: "Young Do Park"
 page-layout: full
 listing:
   id: recent
