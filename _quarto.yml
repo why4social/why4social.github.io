@@ -16,6 +16,7 @@ website:
   site-url: "https://why4social.github.io"
   favicon: favicon.svg
   open-graph: true
+  search: false
   navbar:
     left:
       - text: "About"
@@ -24,16 +25,8 @@ website:
         href: research.qmd
       - text: "Blog"
         href: blog/index.qmd
-    right:
-      - icon: github
-        href: https://github.com/why4social
-        aria-label: GitHub
-      - icon: rss
-        href: blog/index.xml
-        aria-label: RSS
   page-footer:
     left: "© 2026 Young Do Park"
-    right: "Built with [Quarto](https://quarto.org)"
 
 format:
   html:
