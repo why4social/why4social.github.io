@@ -1,0 +1,11 @@
+---
+# Copy this folder to blog/<short-name>/ (no underscore) to start a new post.
+title: "Post title"
+description: "One line that shows up on the card"
+date: "2026-12-15"
+categories: [research]
+# image: cover.jpg      # optional card image, saved in this folder
+# lang: ko              # add this line for a Korean post
+---
+
+Text here.

@@ -1,12 +1,30 @@
 ---
-title: ""
+pagetitle: "Young Do Park | WHY4SOCIAL"
+page-layout: full
 listing:
-  contents: posts
+  id: recent
+  contents:
+    - "blog/*/index.qmd"
+    - "methods/*/index.qmd"
   sort: "date desc"
   type: grid
   grid-columns: 3
-  image-height: "220px"
-  categories: true
-  fields: [image, title, description, date, categories]
-page-layout: full
+  max-items: 6
+  fields: [image, date, title, description, categories]
+  image-placeholder: placeholder.svg
+  feed: false
 ---
+
+::: {.hero}
+<p class="eyebrow">PhD Student · College of Social Work · The Ohio State University</p>
+<h1 class="name">Young Do Park</h1>
+
+<p class="lede">He studies the health and well-being of family caregivers for people with chronic illness and disabilities, and how policy and social conditions shape them.</p>
+
+<p class="links"><a href="research.html">Research</a><a href="methods/index.html">Methods notes</a><a href="about.html">About</a></p>
+:::
+
+<p class="eyebrow">Recent writing</p>
+
+::: {#recent}
+:::
