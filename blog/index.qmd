@@ -1,6 +1,5 @@
 ---
 title: "Blog"
-subtitle: "Thoughts on research, social work, and academic life"
 listing:
   contents:
     - "*/index.qmd"

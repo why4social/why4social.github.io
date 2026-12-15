@@ -18,14 +18,12 @@ website:
   open-graph: true
   navbar:
     left:
-      - text: "Research"
-        href: research.qmd
-      - text: "Methods"
-        href: methods/index.qmd
-      - text: "Blog"
-        href: blog/index.qmd
       - text: "About"
         href: about.qmd
+      - text: "Research"
+        href: research.qmd
+      - text: "Blog"
+        href: blog/index.qmd
     right:
       - icon: github
         href: https://github.com/why4social

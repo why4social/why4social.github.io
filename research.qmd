@@ -14,6 +14,10 @@ He asks how the way a society shares the responsibility of care shapes caregiver
 <!--
 Sections to fill in when ready (remove the comment markers to show them):
 
+## Updates
+
+- YYYY-MM: one line per news item, newest first
+
 ## Publications
 
 ## Presentations
