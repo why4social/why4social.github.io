@@ -16,7 +16,6 @@ website:
   site-url: "https://why4social.github.io"
   favicon: favicon.svg
   open-graph: true
-  search: false
   navbar:
     left:
       - text: "About"
